@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Merge compatible telemetry histograms and report honest percentile intervals instead of interpolating unknown values.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Compatible cumulative histograms and requested percentiles |
+| Output | Merged counts and exact nearest-rank bucket intervals |
+| Limits | No distribution assumption or Prometheus parsing; inputs must represent disjoint samples. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py histogram.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Observability #Histograms #Metrics #Telemetry #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Merge compatible cumulative telemetry histograms and report exact rank bounds instead of invented percentiles.
 
 Python 3.10+. No external dependencies.

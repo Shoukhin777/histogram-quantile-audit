@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "histogram-quantile-audit",
+  "title": "Histogram Quantile Audit",
+  "summary": "Merge compatible telemetry histograms and report honest percentile intervals instead of interpolating unknown values.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py histogram.json",
+    "inputs": "Compatible cumulative histograms and requested percentiles",
+    "outputs": "Merged counts and exact nearest-rank bucket intervals",
+    "documentation": "README.md",
+    "limitations": "No distribution assumption or Prometheus parsing; inputs must represent disjoint samples."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "observability",
+    "histograms",
+    "metrics",
+    "telemetry",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Observability",
+    "#Histograms",
+    "#Metrics",
+    "#Telemetry",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Merge compatible telemetry histograms and report honest percentile intervals instead of interpolating unknown values. Inputs: Compatible cumulative histograms and requested percentiles. Outputs: Merged counts and exact nearest-rank bucket intervals. Limits: No distribution assumption or Prometheus parsing; inputs must represent disjoint samples.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

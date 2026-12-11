@@ -1,0 +1,28 @@
+# Histogram Quantile Audit
+
+> Merge compatible telemetry histograms and report honest percentile intervals instead of interpolating unknown values.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Compatible cumulative histograms and requested percentiles
+- Outputs: Merged counts and exact nearest-rank bucket intervals
+- Example: `python tool.py histogram.json`
+- Limitations: No distribution assumption or Prometheus parsing; inputs must represent disjoint samples.
+- Topics: observability, histograms, metrics, telemetry, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
